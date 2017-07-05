@@ -1,4 +1,3 @@
-# Distributions
 I'll gradually be adding new Distributions but so far I have added the basic ones.
 Those include continuous and discrete ones.
 
