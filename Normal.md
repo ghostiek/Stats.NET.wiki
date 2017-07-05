@@ -11,6 +11,6 @@ How to create your own Normal Distribution
 To get Probability of an event occurring it is very simple. This is the probability that only 16L will be consumed on a given day assuming Normal Distribution.
 
     double WaterConsumedToday = 16;
-    var prob = norm.GetProbabilityLessThanOrEqual(WaterConsumedToday); //0.02275... Around 2.3%
+    var prob = norm.GetProbabilityLessThan(WaterConsumedToday); //0.02275... Around 2.3%
 
 Note: As this is dealing with continuous data only `norm.GetProbabilityLessThanOrEqual()` will be the same as `norm.GetProbabilityLessThan` and they will both be equal to `1-norm.GetProbabilityMoreThanOrEqual()` and `1-GetProbabilityMoreThan()`
