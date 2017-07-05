@@ -8,7 +8,7 @@ How to create your own Normal Distribution
      double VarianceWaterUsed = 4;
      Normal norm = new Normal(AverageWaterUsed, VarianceWaterUsed);
 
-To get Probability of an event occurring it is very simple. This is the probability that only 16L will be consumed on a given day assuming Normal Distribution.
+To get Probability of an event occurring it is very simple. This is the probability that less than 16L will be consumed on a given day assuming Normal Distribution.
 
     double WaterConsumedToday = 16;
     var prob = norm.GetProbabilityLessThan(WaterConsumedToday); //0.02275... Around 2.3%
