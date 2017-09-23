@@ -1,7 +1,7 @@
 I'll gradually be adding new Distributions but so far I have added the basic ones.
 Those include continuous and discrete ones.
 
-All of them will be accessible in the `StatsLib.Distributions` namespace. Down the line I'll probably make a `StatsLib.Distributions.Continuous` and `StatsLib.Distributions.Discrete` distinction but it is not necessary for now.
+All of them will be accessible in the `StatsLib.Distributions.Continuous` or `StatsLib.Distributions.Discrete namespace.
 
 ## Continuous
 1) Chi Squared
